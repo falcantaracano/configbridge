@@ -1,0 +1,5 @@
+# topic: phase2.1
+# Map<String, List<String>>: commas, indexed and legacy format.
+q mapl ml
+q mapl ml2
+q mapl ml3

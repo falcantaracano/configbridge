@@ -1,0 +1,10 @@
+# topic: phase2.1
+# Legacy key=value;key=value format in a single property.
+q map m
+q map m2
+q map m3
+q map m4
+q map m5
+q map m6
+q map m7
+q map m9

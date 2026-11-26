@@ -1,0 +1,4 @@
+# topic: phase2.2
+# All groups set.
+mapping Nested a
+q dump Nested a

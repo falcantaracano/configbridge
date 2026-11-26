@@ -1,0 +1,4 @@
+# topic: phase2.3
+# smallrye.config.secret-handlers = all.
+q s a
+q s b

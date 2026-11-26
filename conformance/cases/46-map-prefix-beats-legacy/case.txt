@@ -1,0 +1,3 @@
+# topic: phase2.1
+# If there are m.* properties the value of m (legacy format) is ignored.
+q map m

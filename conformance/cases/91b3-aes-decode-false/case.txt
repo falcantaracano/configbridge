@@ -1,0 +1,3 @@
+# topic: phase2.3
+# The base64 key used as text does not decrypt the value.
+q s a

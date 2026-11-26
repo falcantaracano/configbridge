@@ -1,0 +1,13 @@
+# topic: phase2.3
+# Unknown handler, failing handler, with default and result not expanded again.
+q s a
+q s b
+q s c
+q s d
+q s e
+q s f
+q list g
+q s h
+q s i
+q s j
+q raw d

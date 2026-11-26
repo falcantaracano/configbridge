@@ -1,0 +1,5 @@
+# topic: phase2.1
+# Keys in different sources; same key in two sources.
+sys m.c=sys
+sys m.d=sys
+q map m

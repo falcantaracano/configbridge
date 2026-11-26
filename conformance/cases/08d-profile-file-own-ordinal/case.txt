@@ -1,0 +1,5 @@
+# topic: 3
+# config_ordinal inside application-dev.properties.
+sys quarkus.profile=dev
+q s k
+q s j

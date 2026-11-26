@@ -1,0 +1,7 @@
+# topic: 2
+# %dev.x in a file against plain x in a source with higher/equal/lower ordinal.
+sys quarkus.profile=dev
+env OTHER=env300
+q s http.port
+q s other
+q s tie

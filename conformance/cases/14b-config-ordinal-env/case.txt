@@ -1,0 +1,7 @@
+# topic: 7
+# CONFIG_ORDINAL / config_ordinal in environment variables.
+env CONFIG_ORDINAL=100
+env K=env
+env J=env
+q s k
+q s j

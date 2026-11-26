@@ -1,0 +1,4 @@
+# topic: phase2.2
+# Empty values in Optional and required fields.
+mapping Basic b
+q dump Basic b

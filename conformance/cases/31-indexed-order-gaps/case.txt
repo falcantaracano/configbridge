@@ -1,0 +1,6 @@
+# topic: phase2.1
+# Numeric (not alphabetical) order and gaps in indexes.
+q idx l
+q list l
+q idx h
+q list h

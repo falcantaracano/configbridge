@@ -1,0 +1,4 @@
+# topic: phase2.3
+# A @ConfigMapping field with ${handler::value}.
+mapping Basic b
+q dump Basic b

@@ -1,0 +1,14 @@
+# topic: base
+# Precedence system > environment > .env > config/ > classpath > META-INF.
+sys e=sys
+sys h=sys-h
+env D=env
+env E=env
+q s a
+q s b
+q s c
+q s d
+q s e
+q s f
+q s g
+q s h

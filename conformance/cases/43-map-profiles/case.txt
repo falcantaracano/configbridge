@@ -1,0 +1,4 @@
+# topic: phase2.1
+# Map with active profile, inactive profile and priority.
+sys quarkus.profile=dev
+q map m

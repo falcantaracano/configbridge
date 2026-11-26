@@ -1,0 +1,4 @@
+# topic: phase2.3
+# Unknown handler in a @ConfigMapping field.
+mapping Basic b
+q dump Basic b

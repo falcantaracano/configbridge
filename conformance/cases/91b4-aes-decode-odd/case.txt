@@ -1,0 +1,3 @@
+# topic: phase2.3
+# encryption-key-decode with a value that is not a boolean.
+q s a

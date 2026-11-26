@@ -1,0 +1,7 @@
+# topic: base
+# An empty value in a high source masks the value of a low one.
+env J=
+q s k
+q s j
+q long k
+q list j

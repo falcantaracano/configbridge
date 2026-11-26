@@ -1,0 +1,4 @@
+# topic: phase2.1
+# Empty element and elements with spaces.
+q list l
+q list m

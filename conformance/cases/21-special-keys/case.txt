@@ -1,0 +1,8 @@
+# topic: base
+# Case sensitivity, quoted keys, indexes and spaces.
+q s Foo.Bar
+q s foo.bar
+q s FOO.BAR
+q s a."b.c".d
+q s l[0]
+q list l

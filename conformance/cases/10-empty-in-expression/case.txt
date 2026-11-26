@@ -1,0 +1,9 @@
+# topic: 5
+# Empty value inside an expression.
+q s a
+q s b
+q s c
+q s d
+q s e
+q s f
+q s g

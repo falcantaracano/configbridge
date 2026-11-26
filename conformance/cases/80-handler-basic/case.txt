@@ -1,0 +1,11 @@
+# topic: phase2.3
+# ${handler::value} with discovered handlers.
+q s a
+q s b
+q s c
+q s d
+q s e
+q s f
+q s g
+q s h
+q raw a

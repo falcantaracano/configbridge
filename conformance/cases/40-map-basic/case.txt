@@ -1,0 +1,6 @@
+# topic: phase2.1
+# Map from properties with a prefix.
+q map m
+q map mm
+q map none
+q map m.c

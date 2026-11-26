@@ -1,0 +1,4 @@
+# topic: 2
+# Same ordinal (config_ordinal) for a source with a plain value and one with a profile value.
+sys quarkus.profile=dev
+q s k

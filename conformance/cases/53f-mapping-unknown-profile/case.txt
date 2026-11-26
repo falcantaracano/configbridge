@@ -1,0 +1,5 @@
+# topic: phase2.2
+# Unknown property in an inactive / active profile.
+default smallrye.config.mapping.validate-unknown=true
+mapping Basic b
+q dump Basic b

@@ -1,0 +1,4 @@
+# topic: phase2.2
+# Optional with one property present but the required one missing.
+mapping Nested a
+q dump Nested a

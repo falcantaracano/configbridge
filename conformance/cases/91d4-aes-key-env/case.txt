@@ -1,0 +1,4 @@
+# topic: phase2.3
+# The key arrives in an environment variable (transformed name).
+env SMALLRYE_CONFIG_SECRET_HANDLER_AES_GCM_NOPADDING_ENCRYPTION_KEY=ClaveDePrueba-1
+q s a

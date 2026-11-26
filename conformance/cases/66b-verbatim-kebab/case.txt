@@ -1,0 +1,4 @@
+# topic: phase2.2
+# With VERBATIM the kebab name does not apply.
+mapping Verb v
+q dump Verb v

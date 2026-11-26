@@ -1,0 +1,26 @@
+# topic: 8
+# Environment variable name rules.
+env A_B=env1
+env FOO_BAR_BAZ=env2
+env FOO__BAR__BAZ=env3
+env FOO_BAR_0__BAZ=env4
+env TRADING_NAÏVE=env5
+env TRADING__FOO_=env6
+env x_y=env7
+env NUM_1_X=env9
+env TRADING_CAFE=env10
+env A_B_=env11
+q s a.b
+q s foo.bar-baz
+q s foo."bar".baz
+q s foo.bar[0].baz
+q s trading.naïve
+q s trading.foo/
+q s x.y
+q s x-y
+q s num.1.x
+q s trading.café
+q s trading.cafe
+q s a.b/
+q s a-b
+q s A.B

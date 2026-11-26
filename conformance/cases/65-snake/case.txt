@@ -1,0 +1,4 @@
+# topic: phase2.2
+# namingStrategy SNAKE_CASE.
+mapping Snake s
+q dump Snake s

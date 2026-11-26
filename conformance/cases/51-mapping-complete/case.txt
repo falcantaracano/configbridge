@@ -1,0 +1,4 @@
+# topic: phase2.2
+# All fields set, indexed list, map with a dotted key.
+mapping Basic b
+q dump Basic b

@@ -1,0 +1,4 @@
+# topic: phase2.2
+# Required group, absent optional, empty map/list and @WithParentName.
+mapping Nested a
+q dump Nested a

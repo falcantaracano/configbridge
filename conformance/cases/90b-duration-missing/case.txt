@@ -1,0 +1,4 @@
+# topic: phase2.3
+# Missing and empty Duration.
+q dur v
+q dur nope

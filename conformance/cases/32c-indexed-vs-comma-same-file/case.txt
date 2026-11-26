@@ -1,0 +1,3 @@
+# topic: phase2.1
+# Same file (equal ordinal): indexed wins.
+q list l

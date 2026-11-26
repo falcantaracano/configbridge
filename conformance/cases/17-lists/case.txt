@@ -1,0 +1,16 @@
+# topic: 10
+# Comma separated lists.
+q list a
+q list b
+q list c
+q list d
+q list e
+q list f
+q list g
+q list h
+q list i
+q list i2
+q list j
+q list k
+q list l
+q list nope

@@ -1,0 +1,6 @@
+# topic: phase2.3
+# Handler inside a mapping default and with withDefaultValue.
+default d1=${rev::abc}
+default d2=${none::x}
+q s d1
+q s d2

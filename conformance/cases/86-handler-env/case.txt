@@ -1,0 +1,6 @@
+# topic: phase2.3
+# Handler in an environment variable value.
+env SEC_A=${rev::abc}
+env SEC_B=${up::abc}
+q s sec.a
+q s sec.b

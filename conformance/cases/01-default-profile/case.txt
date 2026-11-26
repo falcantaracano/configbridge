@@ -1,0 +1,5 @@
+# topic: base
+# No explicit profile: the default profile is prod.
+q profiles
+q s k
+q s only.dev

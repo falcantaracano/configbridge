@@ -1,0 +1,6 @@
+# topic: base
+# quarkus.profile=dev,test: the last one wins.
+sys quarkus.profile=dev,test
+q profiles
+q s k
+q s j

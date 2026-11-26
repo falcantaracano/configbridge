@@ -1,0 +1,7 @@
+# topic: phase2.1
+# Indexes with sub-properties: names returned by getIndexedProperties.
+q idx s
+q idx p
+q idx q
+q idx s[0]
+q list p

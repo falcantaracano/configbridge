@@ -1,0 +1,4 @@
+# topic: phase2.2
+# Default inside a map group (wildcard).
+mapping Nested a
+q dump Nested a

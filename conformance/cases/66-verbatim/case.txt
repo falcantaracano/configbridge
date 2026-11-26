@@ -1,0 +1,4 @@
+# topic: phase2.2
+# namingStrategy VERBATIM.
+mapping Verb v
+q dump Verb v

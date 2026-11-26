@@ -1,0 +1,4 @@
+# topic: phase2.2
+# With SNAKE_CASE kebab names do not apply.
+mapping Snake s
+q dump Snake s

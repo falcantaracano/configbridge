@@ -1,0 +1,12 @@
+# topic: 6
+# Nested, cycles, across sources and with profiles.
+sys quarkus.profile=dev
+q s url
+q s n1
+q s cyc1
+q s dyn
+q s named
+q s def
+q s def2
+q s miss
+q raw url

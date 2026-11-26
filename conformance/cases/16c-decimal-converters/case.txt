@@ -1,0 +1,18 @@
+# topic: 9
+# Decimals: Infinity, NaN, suffixes, exponent, spaces.
+q double a
+q double b
+q double c
+q double d
+q double e
+q double f
+q double g
+q double h
+q double i
+q double j
+q double k
+q double l
+q double m
+q double n
+q double o
+q double p

@@ -1,0 +1,6 @@
+# topic: phase2.2
+# The same mapping registered with two prefixes.
+mapping Basic b1
+mapping Basic b2
+q dump Basic b1
+q dump Basic b2

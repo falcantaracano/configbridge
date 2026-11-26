@@ -1,0 +1,4 @@
+# topic: phase2.2
+# Optional<Group>: only the property that has a default is set.
+mapping OptionalDefault c
+q dump OptionalDefault c

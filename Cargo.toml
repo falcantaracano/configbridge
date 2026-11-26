@@ -1,0 +1,36 @@
+[package]
+name = "configbridge"
+version = "0.1.1"
+edition = "2024"
+rust-version = "1.88"
+description = "Layered configuration (ordinal sources, profiles, expressions, env vars, encrypted secrets) compatible with SmallRye Config / Quarkus"
+license = "Apache-2.0"
+readme = "README.md"
+repository = "https://github.com/falcantaracano/configbridge"
+keywords = ["config", "configuration", "quarkus", "properties", "vault"]
+categories = ["config"]
+# Allow list: only these files are published.
+include = ["/src/**/*.rs", "/examples/**", "/tests/demo_files.rs", "/Cargo.toml", "/README.md", "/LICENSE"]
+
+[workspace]
+members = ["derive"]
+
+[dependencies]
+configbridge-derive = { path = "derive", version = "=0.1.1", optional = true }
+# Feature `vault`: OpenBao / Vault source (counterpart of `quarkus-vault`).
+reqwest = { version = "0.13", default-features = false, features = ["blocking", "rustls"], optional = true }
+serde_json = { version = "1", optional = true }
+# Feature `crypto`: `aes-gcm-nopadding` handler (counterpart of `smallrye-config-crypto`).
+aes-gcm = { version = "0.11", optional = true }
+sha2 = { version = "0.11", optional = true }
+base64 = { version = "0.23", optional = true }
+getrandom = { version = "0.4", optional = true }
+
+[features]
+default = ["derive", "crypto"]
+derive = ["dep:configbridge-derive"]
+vault = ["dep:reqwest", "dep:serde_json"]
+crypto = ["dep:aes-gcm", "dep:sha2", "dep:base64", "dep:getrandom"]
+
+[package.metadata.docs.rs]
+all-features = true

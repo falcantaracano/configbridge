@@ -1,0 +1,5 @@
+# topic: phase2.2
+# b[0] and b.tags.extra are under the prefix.
+default smallrye.config.mapping.validate-unknown=true
+mapping Basic b
+q dump Basic b

@@ -1,0 +1,23 @@
+# topic: 9
+# Booleans.
+q bool t1
+q bool t2
+q bool t3
+q bool t4
+q bool t5
+q bool t6
+q bool t7
+q bool t8
+q bool t9
+q bool t10
+q bool f1
+q bool f2
+q bool f3
+q bool f4
+q bool f5
+q bool f6
+q bool f7
+q bool f8
+q bool f9
+q bool f10
+q bool nope

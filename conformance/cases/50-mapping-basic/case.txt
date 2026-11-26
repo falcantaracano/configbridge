@@ -1,0 +1,4 @@
+# topic: phase2.2
+# Mapping with defaults, empty Optionals and empty collections.
+mapping Basic b
+q dump Basic b

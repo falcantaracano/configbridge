@@ -1,0 +1,4 @@
+# topic: phase2.2
+# Map<String,String> with a quoted key and a sub-key.
+mapping Basic b
+q dump Basic b

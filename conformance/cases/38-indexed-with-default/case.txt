@@ -1,0 +1,6 @@
+# topic: phase2.1
+# Default value with commas and indexed values in a file.
+default l=a,b
+default d=p,q
+q list l
+q list d

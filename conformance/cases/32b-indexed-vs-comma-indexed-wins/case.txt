@@ -1,0 +1,3 @@
+# topic: phase2.1
+# Commas in classpath (250) and indexed in config/ (260): indexed wins.
+q list l

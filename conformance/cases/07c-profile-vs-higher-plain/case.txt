@@ -1,0 +1,5 @@
+# topic: 2
+# %dev.k in a low source, plain k in a high one, and the reverse.
+sys quarkus.profile=dev
+q s k
+q s j

@@ -1,0 +1,5 @@
+# topic: phase2.1
+# Indexed with active and inactive profile prefixes.
+sys quarkus.profile=dev
+q idx l
+q list l

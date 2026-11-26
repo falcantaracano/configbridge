@@ -1,0 +1,15 @@
+# topic: phase2.3
+# aes-gcm-nopadding with the key as text in application.properties.
+q s a
+q s b
+q s c
+q s f
+q s g
+q s h
+q s i
+q s j
+q s k
+q s l
+q s m
+q s n
+q raw a

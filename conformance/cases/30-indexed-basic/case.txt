@@ -1,0 +1,6 @@
+# topic: phase2.1
+# Indexed list l[0..2]: names and values.
+q idx l
+q list l
+q s l[1]
+q s l

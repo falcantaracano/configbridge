@@ -1,0 +1,14 @@
+# topic: 4
+# Escapes of ${ in files: \$, $$, \\${.
+q raw a
+q s a
+q raw b
+q s b
+q raw c
+q s c
+q raw d
+q s d
+q s e
+q s f
+q s g
+q s h

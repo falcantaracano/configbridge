@@ -1,0 +1,8 @@
+# topic: 3
+# application-dev.properties against application.properties and config/application.properties.
+sys quarkus.profile=dev
+q s a
+q s b
+q s c
+q s d
+q s e

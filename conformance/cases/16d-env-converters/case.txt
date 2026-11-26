@@ -1,0 +1,22 @@
+# topic: 9
+# Converters with environment values (spaces are kept): trimming and suffixes.
+env N1= 42 
+env N2=42 
+env B1=true 
+env B2= SI
+env D1= 1.5d 
+env D2=0x1.8p1
+env D3=1e400
+env D4=-0.0
+env I1=2147483648
+env L1=a, b ,c
+q long n1
+q long n2
+q bool b1
+q bool b2
+q double d1
+q double d2
+q double d3
+q double d4
+q long i1
+q list l1

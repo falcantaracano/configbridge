@@ -1,0 +1,5 @@
+# topic: 7
+# config_ordinal in .env and environment, and in application.properties.
+env J=env
+q s k
+q s j

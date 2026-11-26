@@ -1,0 +1,6 @@
+# topic: base
+# Same ordinal in two 'classpath' directories and in META-INF.
+q s k
+q s j
+q s m
+q s mp

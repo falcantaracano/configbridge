@@ -1,0 +1,7 @@
+# topic: 11
+# Two parents: quarkus.config.profile.parent=p1,p2.
+sys quarkus.profile=dev
+q profiles
+q s k
+q s a
+q s b

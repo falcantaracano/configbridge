@@ -1,0 +1,20 @@
+# topic: 7
+# java.util.Properties parser: separators, continuations, \u, UTF-8, comments.
+q s a
+q s b
+q s c
+q s d
+q s e
+q s f
+q s g
+q s h
+q s i
+q s j k
+q s k
+q s l
+q s m
+q s n
+q s #o
+q s p
+q s q
+q s r

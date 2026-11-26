@@ -1,0 +1,5 @@
+# topic: 7
+# config_ordinal in system properties.
+sys config_ordinal=10
+sys k=sys
+q s k

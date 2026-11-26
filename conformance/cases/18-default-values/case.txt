@@ -1,0 +1,20 @@
+# topic: 12
+# withDefaultValue / @ConfigProperty(defaultValue) with expressions.
+sys quarkus.profile=dev
+default d1=${y}
+default d2=lit
+default blank=def
+default d3=def3
+default d4=${nope}
+default d5=${nope:z}
+default profile=pd
+q s d1
+q s d2
+q s blank
+q s d3
+q s d4
+q s d5
+q s profile
+q long d1
+q list d1
+q s nodef

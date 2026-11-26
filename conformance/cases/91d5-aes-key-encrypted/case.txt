@@ -1,0 +1,3 @@
+# topic: phase2.3
+# The key is encrypted with the handler itself (recursion).
+q s a

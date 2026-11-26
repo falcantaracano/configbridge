@@ -1,0 +1,5 @@
+# topic: base
+# quarkus.profile from a system property.
+sys quarkus.profile=dev
+q profiles
+q s k

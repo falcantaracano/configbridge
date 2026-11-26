@@ -1,0 +1,4 @@
+# topic: base
+# quarkus.profile defined inside application.properties and in .env.
+q profiles
+q s k

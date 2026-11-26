@@ -1,0 +1,5 @@
+# topic: phase2.2
+# Missing required fields and unconvertible values: the build fails.
+mapping Basic b
+q dump Basic b
+q s b.port

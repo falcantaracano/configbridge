@@ -1,0 +1,6 @@
+# topic: 1,11
+# Multi-level hierarchy and list of parents.
+sys quarkus.profile=dev
+q profiles
+q s k
+q s only

@@ -1,0 +1,5 @@
+# topic: phase2.2
+# Same field in several sources.
+sys b.port=7
+mapping Basic b
+q dump Basic b

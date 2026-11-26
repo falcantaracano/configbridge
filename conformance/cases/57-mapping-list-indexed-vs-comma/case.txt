@@ -1,0 +1,4 @@
+# topic: phase2.2
+# Optional<List> with indexed and comma forms according to ordinal.
+mapping Basic b
+q dump Basic b

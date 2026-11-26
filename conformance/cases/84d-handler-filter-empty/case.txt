@@ -1,0 +1,4 @@
+# topic: phase2.3
+# Empty filter value (cleared property).
+q s a
+q s b

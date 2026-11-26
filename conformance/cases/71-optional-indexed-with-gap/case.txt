@@ -1,0 +1,4 @@
+# topic: phase2.2
+# Optional<List> indexed with indexes 0 and 5.
+mapping Basic b
+q dump Basic b

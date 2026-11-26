@@ -1,0 +1,4 @@
+# topic: phase2.2
+# Optional<Group> with a defaulted field and no properties: is it created?
+mapping OptionalDefault c
+q dump OptionalDefault c

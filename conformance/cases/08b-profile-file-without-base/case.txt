@@ -1,0 +1,4 @@
+# topic: 3
+# application-dev.properties without application.properties in that location.
+sys quarkus.profile=dev
+q s k

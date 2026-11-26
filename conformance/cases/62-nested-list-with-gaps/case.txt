@@ -1,0 +1,4 @@
+# topic: phase2.2
+# Indexes 0 and 2: the group list has two elements.
+mapping Nested a
+q dump Nested a

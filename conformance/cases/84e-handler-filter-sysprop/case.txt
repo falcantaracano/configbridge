@@ -1,0 +1,5 @@
+# topic: phase2.3
+# Filter from a system property and a nonexistent handler in the list.
+sys smallrye.config.secret-handlers=up,zzz
+q s a
+q s b

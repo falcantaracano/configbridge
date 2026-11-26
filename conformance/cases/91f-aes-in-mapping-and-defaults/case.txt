@@ -1,0 +1,6 @@
+# topic: phase2.3
+# The handler inside a mapping and a default.
+default d1=${aes-gcm-nopadding::DAECAwQFBgcICQoLDIk-6J1v1-xrLlqhYbr3ic9MtDQT}
+mapping Basic b
+q dump Basic b
+q s d1

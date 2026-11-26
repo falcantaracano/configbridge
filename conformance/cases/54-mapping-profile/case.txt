@@ -1,0 +1,5 @@
+# topic: phase2.2
+# The active profile wins in mapping fields.
+sys quarkus.profile=dev
+mapping Basic b
+q dump Basic b

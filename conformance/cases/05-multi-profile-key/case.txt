@@ -1,0 +1,7 @@
+# topic: base
+# %a,b.key: the most specific one wins.
+sys quarkus.profile=a,b
+q profiles
+q s k
+q s m
+q s n

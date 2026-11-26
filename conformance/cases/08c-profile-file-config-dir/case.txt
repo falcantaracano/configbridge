@@ -1,0 +1,4 @@
+# topic: 3
+# config/application-dev.properties against classpath/application.properties.
+sys quarkus.profile=dev
+q s k

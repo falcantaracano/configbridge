@@ -1,0 +1,4 @@
+# topic: phase2.2
+# Optional<Group> with a default and the required one set.
+mapping OptionalDefault c
+q dump OptionalDefault c

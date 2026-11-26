@@ -1,0 +1,7 @@
+# topic: 8,base
+# Environment variables with a profile (_DEV_KEY, %dev...).
+sys quarkus.profile=dev
+env _DEV_K=envdev
+env _TEST_K=envtest
+env K=envplain
+q s k

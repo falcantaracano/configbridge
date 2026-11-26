@@ -1,0 +1,4 @@
+# topic: 2
+# dev,test: %test in a low source and %dev in a high one (profile or ordinal?).
+sys quarkus.profile=dev,test
+q s k

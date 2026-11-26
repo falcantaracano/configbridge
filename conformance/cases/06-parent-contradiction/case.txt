@@ -1,0 +1,6 @@
+# topic: 1
+# Docs: dev, parent common, %common.my.prop=0, %dev.my.prop=5678 (0 or 5678?).
+sys quarkus.profile=dev
+q profiles
+q s my.prop
+q s only.parent

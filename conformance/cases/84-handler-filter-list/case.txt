@@ -1,0 +1,5 @@
+# topic: phase2.3
+# smallrye.config.secret-handlers = rev: only that discovered handler.
+q s a
+q s b
+q s c

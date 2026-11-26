@@ -1,0 +1,4 @@
+# topic: phase2.2
+# Required list that reduces to null.
+mapping Basic b
+q dump Basic b

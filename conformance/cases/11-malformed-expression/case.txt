@@ -1,0 +1,18 @@
+# topic: 6
+# Unclosed ${ and other doubtful syntax.
+q s a
+q s b
+q s c
+q s d
+q s e
+q s f
+q s g
+q s h
+q s i
+q s j
+q s k
+q s l
+q s m
+q s n
+q s o
+q s p

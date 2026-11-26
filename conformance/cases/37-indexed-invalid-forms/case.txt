@@ -1,0 +1,12 @@
+# topic: phase2.1
+# Forms that are NOT a valid index.
+q idx a
+q idx b
+q idx c
+q idx d
+q idx e
+q idx f
+q idx g
+q idx g[0]
+q idx h
+q list f

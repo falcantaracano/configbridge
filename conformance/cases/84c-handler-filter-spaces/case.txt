@@ -1,0 +1,5 @@
+# topic: phase2.3
+# List with spaces and a trailing comma.
+q s a
+q s b
+q s c

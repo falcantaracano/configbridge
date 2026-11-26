@@ -1,0 +1,5 @@
+# topic: 2
+# QUARKUS_HTTP_PORT in the environment against %dev.quarkus.http.port in a file.
+sys quarkus.profile=dev
+env QUARKUS_HTTP_PORT=7000
+q s quarkus.http.port

@@ -1,0 +1,4 @@
+# topic: phase2.3
+# Without the encryption-key property.
+q s a
+q s b

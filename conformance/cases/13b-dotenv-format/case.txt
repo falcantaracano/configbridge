@@ -1,0 +1,13 @@
+# topic: 7
+# .env format (quotes, export, comments, dotted and lowercase names).
+q s foo.bar
+q s quoted
+q s single
+q s exported
+q s lower.case
+q s lower_case
+q s dotted.name
+q s space
+q s empty
+q s with.hash
+q s uni

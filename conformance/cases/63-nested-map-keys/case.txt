@@ -1,0 +1,4 @@
+# topic: phase2.2
+# Map keys with hyphen, upper case and quotes.
+mapping Nested a
+q dump Nested a

@@ -1,0 +1,16 @@
+# topic: 9
+# Integers: spaces, signs, hex, underscores, overflows.
+q long a
+q long b
+q long c
+q long d
+q long e
+q long f
+q long g
+q long h
+q long i
+q long j
+q long k
+q long l
+q long m
+q long n

@@ -1,0 +1,4 @@
+# topic: phase2.3
+# The key is only in a system property.
+sys smallrye.config.secret-handler.aes-gcm-nopadding.encryption-key=ClaveDePrueba-1
+q s a

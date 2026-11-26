@@ -1,0 +1,4 @@
+# topic: 7
+# config_ordinal in property files (and as a readable property).
+q s k
+q s config_ordinal
