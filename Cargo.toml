@@ -1,6 +1,6 @@
 [package]
 name = "configbridge"
-version = "0.1.1"
+version = "0.1.2"
 edition = "2024"
 rust-version = "1.89"
 description = "Layered configuration (ordinal sources, profiles, expressions, env vars, encrypted secrets) compatible with SmallRye Config / Quarkus"

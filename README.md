@@ -25,24 +25,59 @@ configbridge = "0.1"
 
 ## Usage
 
-```rust,ignore
-use configbridge::ConfigBuilder;
+Create `resources/application.properties` next to your `Cargo.toml`:
 
-let config = ConfigBuilder::new()
-    .system_properties_from_args(std::env::args()) // -Dquarkus.profile=dev
-    .env_from_process()
-    .default_files(std::path::Path::new("."), &["./src/main/resources".into()])
-    .build()?;
-
-let port: u16 = config.get("app.server.port")?;
-let limit: i64 = config.get_with_default("app.limit", "1000")?;
+```properties
+app.server.port=8080
+%dev.app.server.port=9090
 ```
 
+Then use it from `src/main.rs`:
+
+```rust,no_run
+use std::path::Path;
+
+use configbridge::ConfigBuilder;
+
+fn main() -> Result<(), Box<dyn std::error::Error>> {
+    let config = ConfigBuilder::new()
+        .system_properties_from_args(std::env::args()) // -Dquarkus.profile=dev
+        .env_from_process()
+        .default_files(Path::new("."), &["./resources".into()])
+        .build()?;
+
+    let port: u16 = config.get("app.server.port")?;
+    let limit: i64 = config.get_with_default("app.limit", "1000")?;
+
+    println!("app.server.port = {port}");
+    println!("app.limit = {limit}");
+    Ok(())
+}
+```
+
+`cargo run` uses the default profile, `prod`:
+
+```text
+app.server.port = 8080
+app.limit = 1000
+```
+
+`cargo run -- -Dquarkus.profile=dev` activates the `dev` profile:
+
+```text
+app.server.port = 9090
+app.limit = 1000
+```
+
+Relative paths are resolved against the directory the program runs from. In a project shared with
+Java, point the resource directory to `./src/main/resources`.
+
 To dump the effective configuration (active profiles, sources by ordinal and the origin of every
-value):
+value), run the `dump` example from a clone of the
+[repository](https://github.com/falcantaracano/configbridge):
 
 ```sh
-cargo run --example dump -- --cwd . --res src/main/resources -Dquarkus.profile=dev
+cargo run --example dump -- --cwd . --res path/to/resources -Dquarkus.profile=dev
 ```
 
 ## What is implemented
@@ -70,6 +105,10 @@ cargo run --example dump -- --cwd . --res src/main/resources -Dquarkus.profile=d
   `@ConfigMapping` uses, in case `quarkus.config.mapping.validate-unknown` is enabled.
 
 ## Config mappings
+
+The snippets in this section and in [Secrets](#secrets) are fragments, not complete programs.
+`Config::builder()` is the same as `ConfigBuilder::new()`, `cwd` is the working directory (`&Path`)
+and `resources` is the list of resource directories (`Vec<PathBuf>`).
 
 ```rust,ignore
 #[derive(ConfigMapping)]
