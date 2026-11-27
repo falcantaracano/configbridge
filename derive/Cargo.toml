@@ -2,7 +2,7 @@
 name = "configbridge-derive"
 version = "0.1.1"
 edition = "2021"
-rust-version = "1.88"
+rust-version = "1.89"
 description = "#[derive(ConfigMapping)] procedural macro for the configbridge crate"
 license = "Apache-2.0"
 readme = "README.md"
